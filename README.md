@@ -1,29 +1,36 @@
 # Kaiki Guedes
 
-**Engenharia de Software • Dados, BI & Automação**
+**Software Engineering Student | E-commerce Analyst | Data Analytics & Automation**
 
-Estudante de Engenharia de Software na UNAERP e analista de e-commerce. Minha experiência com operações digitais, catálogos de produtos e marketplaces despertou meu interesse em transformar dados em decisões e automatizar processos de negócio.
+Sou estudante de Engenharia de Software na UNAERP e atuo como analista de e-commerce. Trago experiência em operações digitais, gestão de catálogos e marketplaces, além de formação técnica em TI. Meu foco é aplicar tecnologia a problemas de negócio: organizar dados, acompanhar indicadores e automatizar processos.
 
-## Conhecimentos e desenvolvimento
+### Base técnica
 
-| Conhecimentos atuais | Em desenvolvimento |
+| Área | Conhecimentos e ferramentas |
 | :--- | :--- |
-| SQL e PL/SQL (Oracle) | Python para análise de dados |
-| Excel e VBA | Power BI e modelagem de dados |
-| Operações de e-commerce | Git e GitHub |
-| Formação técnica em TI | Fundamentos de Linux, Cloud e DevOps |
+| Banco de dados | SQL e PL/SQL (Oracle) — fundamentos |
+| Análise e operação | Excel, VBA e operações de e-commerce |
+| Tecnologia | Formação técnica em TI e experiência em suporte técnico |
+| Em desenvolvimento | Python, Power BI, Git/GitHub, Linux e fundamentos de DevOps |
 
-## Portfólio em construção
+### Portfólio
 
-Projetos planejados para aplicar conhecimentos a problemas reais, utilizando dados públicos ou simulados:
+Projetos de aprendizagem orientados a problemas de negócio. Utilizo apenas bases públicas ou simuladas, sem dados de empresas.
 
-- **Análise de vendas e estoque** — consultas SQL e indicadores comerciais.
-- **Dashboard de e-commerce** — análise de receita, pedidos e desempenho de produtos.
-- **Automação de dados** — tratamento e validação de arquivos com Python.
-- **Laboratório DevOps** — versionamento, Linux, containers e integração contínua.
+| Projeto | Objetivo | Status |
+| :--- | :--- | :--- |
+| E-commerce Analytics | SQL, vendas, estoque e indicadores comerciais | Em desenvolvimento |
+| E-commerce BI | Dashboard e modelagem de dados | Planejado |
+| Data Automation | Tratamento e validação de arquivos com Python | Planejado |
+| DevOps Lab | Linux, containers e integração contínua | Planejado |
 
-Cada projeto publicado terá documentação, instruções de execução e resultados reproduzíveis.
+### Formação
 
----
+- **Engenharia de Software** — Universidade de Ribeirão Preto (UNAERP), em andamento.
+- **Curso técnico de TI** — SENAI.
+- **Estudos de PL/SQL Oracle** — IFRS.
+- **Inglês:** intermediário.
 
-*Aprendizado contínuo, prática e tecnologia aplicada a negócios.*
+### About me
+
+I am a Software Engineering student with practical experience in e-commerce operations. I am building skills in data analytics and automation, with an interest in how technology can solve business problems.
